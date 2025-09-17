@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+xlsxwriter
+statsmodels
+sktime
+mlforecast
+lightgbm
+nixtlats
+streamlit-authenticator
